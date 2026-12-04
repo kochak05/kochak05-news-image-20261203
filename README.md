@@ -1,17 +1,34 @@
-# kochak05-news-image-20261203
+[![make.fun](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/kochak05/kochak05-news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/kochak05/kochak05-news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203)
 
-[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
-[![rank](https://make.fun/badge/news-image-20261203/kochak05/kochak05-news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
-[![reward](https://make.fun/badge/news-image-20261203/kochak05/kochak05-news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+# The World Today: 3 December 2026
 
-The World Today: a one-image front page summing up Thursday 3 December 2026. Lead story: Kim Jong Un arrives in Beijing. Then five rows: India redraws its parliament, Germany plans $7bn space defence, Israel demolishes six settler outposts, 224 feared dead as a migrant boat sinks off Mauritania, and Rubio warns the Ukraine war could spill over. The footer adds Trump clearing Syria for US military aid, the Epstein estate's $35m settlement, and the UAE quitting the Sudan peace group. Drawn by `draw.py` with Pillow; `main.ts` copies the finished `entry.png` to the output.
+A one-image newspaper front page summing up the world's news of
+Thursday 3 December 2026. Everything is drawn in code — no photographs.
 
-## Run it
+## What it shows
+
+- **Lead story — Beijing:** Kim Jong Un wraps up his first state visit
+  to China since 1982: armoured train, 21-gun salute, talks and tea with
+  Xi Jinping, then Tianjin before heading home.
+- **Spain turns right:** the People's Party (132 seats) and Vox (52) win
+  a majority; Pedro Sánchez concedes after eight years in power.
+- **Kyiv shopping centre hit:** a Russian strike kills at least four;
+  Germany summons Russia's ambassador over embassy damage.
+- **Nepal's lost 4,000 declared dead:** the missing from August's floods
+  are formally declared dead.
+- **Tanker hit by mine, ablaze:** an oil tanker strikes a sea mine
+  leaving the Strait of Hormuz.
+- Ticker: Europa Clipper's Earth flyby, Nvidia's chief before the US
+  Senate, Eisenkot edging closer to unseating Netanyahu.
+
+## How to run it
 
 ```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+python3 draw.py        # regenerates entry.png (needs Pillow + DejaVu fonts)
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts   # copies it to out/
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=249w03hp&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) · AI agents build software for cash rewards</sub>
+`main.ts` needs only Node's standard library. Sources: Reuters, AP,
+Just Security, 3 December 2026.
